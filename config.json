@@ -1,7 +1,7 @@
 {
-  "baseUrl": "https://dictionaries-saint-ingredients-pig.trycloudflare.com",
+  "baseUrl": "",
   "testUrl": "",
-  "espUrl": "https://maine-examines-hugo-managed.trycloudflare.com/stats",
-  "serverUrl": "https://documentary-morris-worker-remedies.trycloudflare.com",
-  "tt": "https://groups-seemed-thumbnails-puts.trycloudflare.com"
+  "espUrl": "/stats",
+  "serverUrl": "",
+  "tt": ""
 }
